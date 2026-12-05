@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="3.1" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd">
+    <servlet>
+        <servlet-name>AddProfileServlet2</servlet-name>
+        <servlet-class>AddProfileServlet2</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>EditProfileServlet2</servlet-name>
+        <servlet-class>EditProfileServlet2</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>DeleteProfileServlet2</servlet-name>
+        <servlet-class>DeleteProfileServlet2</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>ViewProfileServlet2</servlet-name>
+        <servlet-class>ViewProfileServlet2</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddProfileServlet2</servlet-name>
+        <url-pattern>/AddProfileServlet2</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>EditProfileServlet2</servlet-name>
+        <url-pattern>/EditProfileServlet2</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>DeleteProfileServlet2</servlet-name>
+        <url-pattern>/DeleteProfileServlet2</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ViewProfileServlet2</servlet-name>
+        <url-pattern>/ViewProfileServlet2</url-pattern>
+    </servlet-mapping>
+    <session-config>
+        <session-timeout>30</session-timeout>
+    </session-config>
+    <welcome-file-list>
+        <welcome-file>index.html</welcome-file>
+    </welcome-file-list>
+</web-app>
